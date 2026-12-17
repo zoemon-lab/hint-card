@@ -1,0 +1,27 @@
+{
+  "name": "ヒントカード｜段階ヒント",
+  "short_name": "ヒントカード",
+  "description": "問題ごとに、少しずつ答えに近づくヒント1・2・3を用意。必要な人だけが見られるよう、1枚ずつ大きく映したり、切って配るヒントカードを印刷したりできます。何人がどのヒントを使ったかを数えておけば、次の授業でどこが難しかったかがわかります。",
+  "id": "/hint-card/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#a16207",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
